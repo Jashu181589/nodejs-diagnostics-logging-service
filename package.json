@@ -19,6 +19,6 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "debug": "4.3.7"
+    "debug": "4.3.4"
   }
 }
